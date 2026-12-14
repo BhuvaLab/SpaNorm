@@ -2,278 +2,278 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/news.html</loc>
-    <lastmod>2026-12-07T03:24:35.845Z</lastmod>
+    <lastmod>2026-12-14T03:29:07.572Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/get-started.html</loc>
-    <lastmod>2026-12-07T03:24:35.845Z</lastmod>
+    <lastmod>2026-12-14T03:29:07.572Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/isPolished.html</loc>
-    <lastmod>2026-12-07T03:40:14.284Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.216Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/getBackendDevice.html</loc>
-    <lastmod>2026-12-07T03:40:14.280Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.214Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/add_vec_mat_gpu.html</loc>
-    <lastmod>2026-12-07T03:40:14.275Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.212Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/topSVGs.html</loc>
-    <lastmod>2026-12-07T03:40:14.294Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.222Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/tpsBasis.html</loc>
-    <lastmod>2026-12-07T03:40:14.295Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.223Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/gpuDtypeBytes.html</loc>
-    <lastmod>2026-12-07T03:40:14.281Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.215Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/filterGenes.html</loc>
-    <lastmod>2026-12-07T03:40:14.279Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.214Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/SpaNormSVG.html</loc>
-    <lastmod>2026-12-07T03:40:14.293Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.222Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/nbProfilePsi.html</loc>
-    <lastmod>2026-12-07T03:40:14.286Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.218Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/index.html</loc>
-    <lastmod>2026-12-07T03:40:14.367Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.269Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/getSVGResults.html</loc>
-    <lastmod>2026-12-07T03:40:14.281Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.215Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/nbBlockDesign.html</loc>
-    <lastmod>2026-12-07T03:40:14.285Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.217Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/rowSums_gpu.html</loc>
-    <lastmod>2026-12-07T03:40:14.291Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.220Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/plotSpatial.html</loc>
-    <lastmod>2026-12-07T03:40:14.287Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.218Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/HumanDLPFC.html</loc>
-    <lastmod>2026-12-07T03:40:14.283Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.216Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/plotCovariate.html</loc>
-    <lastmod>2026-12-07T03:40:14.287Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.218Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/toGPUMatrix.html</loc>
-    <lastmod>2026-12-07T03:40:14.294Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.222Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/setGPUMemoryBudget.html</loc>
-    <lastmod>2026-12-07T03:40:14.291Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.220Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/is_torch_tensor.html</loc>
-    <lastmod>2026-12-07T03:40:14.283Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.216Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/nbDevianceMoments.html</loc>
-    <lastmod>2026-12-07T03:40:14.285Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.217Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/mult_vec_mat_gpu.html</loc>
-    <lastmod>2026-12-07T03:40:14.284Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.217Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/qlMomentTable.html</loc>
-    <lastmod>2026-12-07T03:40:14.290Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.220Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/qlDispersion.html</loc>
-    <lastmod>2026-12-07T03:40:14.290Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.220Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/SpaNormPCA.html</loc>
-    <lastmod>2026-12-07T03:40:14.293Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.221Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/filter_genes.html</loc>
-    <lastmod>2026-12-07T03:40:15.303Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/spanorm.html</loc>
-    <lastmod>2026-12-07T03:40:15.306Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.873Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/index.html</loc>
-    <lastmod>2026-12-07T03:40:15.092Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.710Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/pl.plot_covariate.html</loc>
-    <lastmod>2026-12-07T03:40:15.304Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/fast_size_factors.html</loc>
-    <lastmod>2026-12-07T03:40:15.303Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/nb_profile_psi.html</loc>
-    <lastmod>2026-12-07T03:40:15.304Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/fit_nb.html</loc>
-    <lastmod>2026-12-07T03:40:15.304Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/pl.plot_spatial.html</loc>
-    <lastmod>2026-12-07T03:40:15.305Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/polish_nb.html</loc>
-    <lastmod>2026-12-07T03:40:15.305Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/settings.html</loc>
-    <lastmod>2026-12-07T03:40:15.305Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.873Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/is_polished.html</loc>
-    <lastmod>2026-12-07T03:40:15.304Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/nb_mu_floor.html</loc>
-    <lastmod>2026-12-07T03:40:15.304Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/spanorm_svg.html</loc>
-    <lastmod>2026-12-07T03:40:15.306Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.873Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/pl.covariate_values.html</loc>
-    <lastmod>2026-12-07T03:40:15.304Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/spanorm_pca.html</loc>
-    <lastmod>2026-12-07T03:40:15.306Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.873Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/calculate_mu.html</loc>
-    <lastmod>2026-12-07T03:40:15.303Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/top_svgs.html</loc>
-    <lastmod>2026-12-07T03:40:15.306Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.873Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/python/polish_spanorm.html</loc>
-    <lastmod>2026-12-07T03:40:15.305Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.872Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/polishNB.html</loc>
-    <lastmod>2026-12-07T03:40:14.288Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.219Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/SpaNormFit.html</loc>
-    <lastmod>2026-12-07T03:40:14.292Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.221Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/resetGPUCache.html</loc>
-    <lastmod>2026-12-07T03:40:14.290Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.220Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/fitNB.html</loc>
-    <lastmod>2026-12-07T03:40:14.280Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.214Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/nbNewtonSolver.html</loc>
-    <lastmod>2026-12-07T03:40:14.286Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.218Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/invert_mat.html</loc>
-    <lastmod>2026-12-07T03:40:14.283Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.216Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/getGPUMemoryBudget.html</loc>
-    <lastmod>2026-12-07T03:40:14.281Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.215Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/nbUnitDeviance.html</loc>
-    <lastmod>2026-12-07T03:40:14.287Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.218Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/checkGPU.html</loc>
-    <lastmod>2026-12-07T03:40:14.278Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.213Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/SpaNorm.html</loc>
-    <lastmod>2026-12-07T03:40:14.292Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.221Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/nbMuFloor.html</loc>
-    <lastmod>2026-12-07T03:40:14.286Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.217Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/tcrossprod_gpu.html</loc>
-    <lastmod>2026-12-07T03:40:14.293Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.222Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/polishSpaNorm.html</loc>
-    <lastmod>2026-12-07T03:40:14.289Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.220Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/dnbinom_gpu.html</loc>
-    <lastmod>2026-12-07T03:40:14.279Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.214Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/matmul_gpu.html</loc>
-    <lastmod>2026-12-07T03:40:14.284Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.217Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/toRMatrix.html</loc>
-    <lastmod>2026-12-07T03:40:14.294Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.222Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/fastSizeFactors.html</loc>
-    <lastmod>2026-12-07T03:40:14.279Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.214Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/hasBadValues.html</loc>
-    <lastmod>2026-12-07T03:40:14.281Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.215Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/calculateMu.html</loc>
-    <lastmod>2026-12-07T03:40:14.278Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.213Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/toGPUVector.html</loc>
-    <lastmod>2026-12-07T03:40:14.294Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.222Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/getBackendDtype.html</loc>
-    <lastmod>2026-12-07T03:40:14.280Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.215Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/invert_mat_batched.html</loc>
-    <lastmod>2026-12-07T03:40:14.283Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.216Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/reference/r/diag_mat.html</loc>
-    <lastmod>2026-12-07T03:40:14.279Z</lastmod>
+    <lastmod>2026-12-14T03:41:42.213Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/r-vs-python.html</loc>
-    <lastmod>2026-12-07T03:24:35.845Z</lastmod>
+    <lastmod>2026-12-14T03:29:07.572Z</lastmod>
   </url>
   <url>
     <loc>https://bhuvalab.github.io/SpaNorm/index.html</loc>
-    <lastmod>2026-12-07T03:24:35.845Z</lastmod>
+    <lastmod>2026-12-14T03:29:07.572Z</lastmod>
   </url>
 </urlset>
